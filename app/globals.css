@@ -379,3 +379,12 @@ body>.hub-case-player{animation:fora-fade-in .3s ease both}.hub-case-player-pane
 @media(prefers-reduced-motion:reduce){.home-games>.game-card.is-revealed{animation-name:tinell-home-card-fade!important;animation-duration:.65s!important;transform:none}}
 
 .game-art.pixel,.detail-art.pixel{background:#174f49 url('/pixel-rush-cover.png') center/cover no-repeat}
+
+/* Clear game labels, Telegram identity and completed quests. */
+.game-card .game-badge{font-size:11px;font-weight:800;letter-spacing:.5px;line-height:1.2;padding:9px 11px;top:10px;left:10px;color:#fff;background:#243449;border:1px solid #ffffff55;border-radius:8px;box-shadow:0 2px 10px #0007}
+.game-card .game-badge.available{color:#1b1406;background:#f5d785;border-color:#ffe9ae}
+.avatar,.profile-avatar{overflow:hidden}.avatar img,.profile-avatar img{width:100%;height:100%;object-fit:cover;border-radius:inherit}
+.quest-row.quest-completed{outline:1px solid #55c88a;outline-offset:-1px;border-radius:12px;background:#55c88a0d;padding-left:12px;padding-right:12px}.quest-completed .quest-icon{color:#7ce4a9}
+.support-thanks{animation:support-thanks-in .7s ease both}.support-thanks .launch-symbol{color:#f1d28b;filter:drop-shadow(0 0 22px #e9c67466)}
+@keyframes support-thanks-in{from{opacity:0;transform:translateY(18px) scale(.97)}to{opacity:1;transform:none}}
+@media(prefers-reduced-motion:reduce){.support-thanks{animation:none}}
