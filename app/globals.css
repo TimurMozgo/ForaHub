@@ -388,3 +388,26 @@ body>.hub-case-player{animation:fora-fade-in .3s ease both}.hub-case-player-pane
 .support-thanks{animation:support-thanks-in .7s ease both}.support-thanks .launch-symbol{color:#f1d28b;filter:drop-shadow(0 0 22px #e9c67466)}
 @keyframes support-thanks-in{from{opacity:0;transform:translateY(18px) scale(.97)}to{opacity:1;transform:none}}
 @media(prefers-reduced-motion:reduce){.support-thanks{animation:none}}
+
+.profile-support-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  min-height: 52px;
+  max-width: 100%;
+  margin-top: 20px;
+  padding: 9px 16px;
+  border: 1px solid #67c995;
+  border-radius: 12px;
+  color: #092718;
+  background: #7bdda8;
+  text-decoration: none;
+  text-align: left;
+  transition: background-color .2s ease;
+}
+.profile-support-link span { display: grid; gap: 2px; }
+.profile-support-link strong { font-size: 14px; }
+.profile-support-link small { color: #17442d; font-size: 12px; }
+.profile-support-link svg { flex-shrink: 0; }
+.profile-support-link:hover { background: #99e9bc; }
+.profile-support-link:focus-visible { outline: 2px solid #b8f6d3; outline-offset: 3px; }
